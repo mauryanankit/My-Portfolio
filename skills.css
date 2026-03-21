@@ -1,0 +1,144 @@
+/* Experience & Hobbies Glowing Containers */
+
+.experience-container, .hobbies-container, .about-container, .skills-container {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+
+  padding: 3rem;
+  border-radius: 25px;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 
+    0 25px 50px rgba(0, 0, 0, 0.25),
+    0 0 0 1px rgba(255, 255, 255, 0.1);
+  transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+  overflow: hidden;
+}
+
+.experience-container::before, .hobbies-container::before, .about-container::before, .skills-container::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent, rgba(245, 158, 11, 0.1), transparent);
+  transform: rotate(45deg);
+  transition: all 0.6s;
+  opacity: 0;
+}
+
+.experience-container:hover, .hobbies-container:hover, .about-container:hover, .skills-container:hover {
+  transform: translateY(-15px);
+  box-shadow: 
+    0 35px 70px rgba(0, 0, 0, 0.4),
+    0 0 50px rgba(245, 158, 11, 0.6),
+    0 0 100px rgba(245, 158, 11, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.experience-container:hover::before, .hobbies-container:hover::before, .about-container:hover::before, .skills-container::before:hover {
+  animation: shimmer 1.5s infinite;
+  opacity: 1;
+}
+
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+  100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+
+.experience-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.experience-item {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  border-left: 4px solid var(--secondary-color);
+  transition: all 0.4s ease;
+}
+
+.experience-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(10px);
+  box-shadow: 
+    0 0 35px rgba(219, 236, 67, 0.8),
+    0 0 55px rgba(225, 235, 39, 0.6),
+    0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.experience-date {
+  min-width: 120px;
+  font-weight: 600;
+  color: var(--accent-color);
+  font-size: 0.95rem;
+}
+
+.experience-content h3 {
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.experience-content h4 {
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.experience-content p, .experience-content ul {
+  color: var(--text-secondary);
+}
+
+.experience-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.experience-content ul li::before {
+  content: '▸';
+  color: var(--secondary-color);
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.hobby-item {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 2.5rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.4s ease;
+}
+
+.hobby-item:hover {
+  transform: translateY(-5px) scale(1.02);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 
+    0 0 35px rgba(24, 237, 9, 0.8),
+    0 0 55px rgba(21, 241, 116, 0.6),
+    0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.hobby-item i {
+  font-size: 3.5rem;
+  color: var(--secondary-color);
+  margin-bottom: 1.5rem;
+}
+
+.hobby-item h4 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}

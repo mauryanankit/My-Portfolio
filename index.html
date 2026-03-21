@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ankit Kumar | Frontend Developer | Portfolio</title>
+  <meta name="description" content="B.Tech CSE | 8.3 CGPA | JavaScript Enthusiast | Web Developer">
+<link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="skills.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Particle Canvas (optional enhancement) -->
+<canvas id="bg-canvas"></canvas>
+
+<header class="hero">
+  <nav class="navbar">
+    <div class="nav-brand">
+      <h2><i class="fa-regular fa-id-badge"></i> Ankit Kumar</h2>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <div class="hero-content" id="home">
+    <div class="hero-img">
+      <img src="photo.png" alt="Ankit Kumar - Frontend Developer" loading="lazy">
+      <div class="img-overlay"></div>
+    </div>
+    <div class="hero-text">
+      <h1>Hi, I'm <span class="typed-text"></span></h1>
+      <p class="hero-subtitle"> B.Tech CSE |  Frontend Developer <br/>
+        Urge for a position in a rapidly growing organization where my analytical abilities, technical & functional expertise can be effectively utilized.</p>
+      <div class="hero-buttons">
+        <a href="resume.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> Download Resume</a>
+        <a href="#contact" class="btn btn-secondary"><i class="fas fa-envelope"></i> Hire Me</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- About Section -->
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+      <div class="about-content">
+        <div class="about-bio">
+
+        <p><b>Frontend Developer skilled in HTML5, CSS3, JavaScript.</b></p>  
+        <p><strong>B.Tech CSE</strong> | K.K University, Bihar | 8.3 CGPA</p>
+        <p>12th - Sainik School Nalanda | 86% (2021)</p>
+        <p>10th - Sainik School Nalanda | 87.6% (2019)</p>
+      </div>
+      
+      
+      
+      <div class="about-stats">
+        <div class="stat">
+          <h3>8.3</h3>
+          <span>CGPA</span>
+        </div>
+        <div class="stat">
+          <h3>86%</h3>
+          <span>12th</span>
+        </div>
+        <div class="stat">
+          <h3>87.6%</h3>
+          <span>10th</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+<!-----------project section------------->
+  <section id="projects" class="section projects-section">
+
+  <div class="container">
+
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-img">
+        <img src="typing game.png" alt="Typing Game" loading="lazy">
+
+        </div>
+        <div class="project-content">
+          <h3>Typing Game</h3>
+          <p>Speed typing game with levels and scoring system. Built with pure JavaScript.</p>
+          <div class="project-links">
+            <a href="https://github.com/mauryanankit/TestUrTyping-Game.git" class="btn btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+            <a href="https://testurtyping-game-440k.onrender.com" class="btn btn-small btn-outline" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img">
+          <img src="brickBreak.png" alt="Brick Breaker" loading="lazy">
+
+        </div>
+        <div class="project-content">
+          <h3>Brick Breaker</h3>
+          <p>Classic arcade game built using pure JavaScript Canvas API.</p>
+          <div class="project-links">
+            <a href="https://github.com/mauryanankit/BrickBreaker.git" class="btn btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+            <a href="https://brickbreaker-0vtq.onrender.com" class="btn btn-small btn-outline" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img">
+          <img src="pvs.png" alt="Pvs sparks" loading="lazy">
+
+        </div>
+        <div class="project-content">
+          <h3>Pvs sparks</h3>
+          <p>PVS Sparks offers quality products, seamless shopping, and fast delivery at great prices.</p>
+          <div class="project-links">
+            <a href="https://github.com/mauryanankit/PVS-sprks-.git" class="btn btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+            <a href="https://pvssparks.com/" class="btn btn-small btn-outline" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img">
+          <img src="swashsutra.png" alt="ShwasSutra Space" loading="lazy">
+
+        </div>
+        <div class="project-content">
+          <h3>ShwasSutra Space</h3>
+          <p>Interactive breathing relaxation app for mindfulness and stress relief.</p>
+          <div class="project-links">
+            <a href="https://github.com/mauryanankit/ShwasSutra-Space.git" class="btn btn-small" target="_blank"><i class="fab fa-github"></i> Code</a>
+            <a href="https://shwassutra-space.onrender.com" class="btn btn-small btn-outline" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="section">
+  <div class="container">
+    <h2 class="section-title">Experience</h2>
+    <div class="experience-container">
+      <div class="experience-timeline">
+
+      <div class="experience-item">
+        <div class="experience-date">2 Months - 2024</div>
+        <div class="experience-content">
+          <h3>Web Development Intern</h3>
+          <h4>PROXENIX</h4>
+          <p>Developed web applications and explored full-stack development skills during hands-on internship.</p>
+        </div>
+      </div>
+      <div class="experience-item">
+        <div class="experience-date">2023-2024</div>
+        <div class="experience-content">
+          <h3>Workshops & Certifications</h3>
+          <h4>Yukti Softwares</h4>
+          <p>AI, Oracle Databases, Profile Management workshops. Leadership Certification for Event Management.</p>
+        </div>
+      </div>
+      <div class="experience-item">
+        <div class="experience-date">College Level</div>
+        <div class="experience-content">
+          <h3>Event Management & Leadership</h3>
+          <p>Managed college events showcasing organizational skills and team coordination abilities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Skills Section -->
+<section id="skills" class="section">
+  <div class="container">
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-grid">
+
+      <div class="skill-item">
+        <i class="fab fa-html5"></i>
+        <h4>HTML5/CSS3</h4>
+        <p>Advanced layouts, animations, responsive design</p>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-js-square"></i>
+        <h4>JavaScript</h4>
+        <p>ES6+, DOM manipulation, async programming</p>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-python"></i>
+        <h4>Python</h4>
+        <p>Backend development, automation scripts</p>
+      </div>
+      <div class="skill-item">
+        <i class="fas fa-database"></i>
+        <h4>MySQL</h4>
+        <p>Database design, SQL queries, optimization</p>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-react"></i>
+        <h4>React</h4>
+        <p>Components, hooks, state management</p>
+      </div>
+      <div class="skill-item">
+        <i class="fab fa-node-js"></i>
+        <h4>Node.js</h4>
+        <p>Backend APIs, Express.js, server-side rendering</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Hobbies Section -->
+<section id="hobbies" class="section">
+  <div class="container">
+    <h2 class="section-title">Hobbies & Interests</h2>
+    <div class="hobbies-container">
+      <div class="hobbies-grid">
+
+      <div class="hobby-item">
+        <i class="fas fa-puzzle-piece"></i>
+        <h4>Solving Riddles & Puzzles</h4>
+        <p>Sharpens analytical thinking and problem-solving skills</p>
+      </div>
+      <div class="hobby-item">
+        <i class="fas fa-camera-retro"></i>
+        <h4>Photography & Editing</h4>
+        <p>Creative visual storytelling and photo manipulation</p>
+      </div>
+      <div class="hobby-item">
+        <i class="fas fa-laptop-code"></i>
+        <h4>Learning Web Technologies</h4>
+        <p>Constantly exploring new front-end and back-end frameworks</p>
+      </div>
+      <div class="hobby-item">
+        <i class="fas fa-plane"></i>
+        <h4>Travelling</h4>
+        <p>Exploring new places, cultures and destinations</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <h3>Let's talk about your next project</h3>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:mauryanankit944@gmail.com">mauryanankit944@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <h4>Phone</h4>
+            <p>+91 7870040452</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Location</h4>
+            <p>Nalanda, Bihar - 803111</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="name" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" name="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <input type="text" id="subject" name="subject" placeholder="Subject">
+        </div>
+        <div class="form-group full-width">
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-large">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2026  Made by Ankit Kumar | <a href="resume.pdf" download>Download Resume</a></p>
+    <div class="social-links">
+      <a href="https://github.com/mauryanankit" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/ankit-kumar-b92962361?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.instagram.com/raftar._.ankit?igsh=MXI4OGJzbzhqZDdqNw==" aria-label="instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/share/1DMGt3kF24/" aria-label="Facebook" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://wa.me/+917870040452" aria-label="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://x.com/Mauryan_Ankit" aria-label="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
