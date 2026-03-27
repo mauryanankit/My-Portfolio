@@ -109,11 +109,14 @@
   margin-right: 0.5rem;
 }
 
+
 .hobbies-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: clamp(1.5rem, 4vw, 2rem);
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 2rem;
 }
+
 
 @media (max-width: 768px) {
   .hobbies-grid {
